@@ -9,7 +9,7 @@
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
     <groupId>org.example</groupId>
-    <artifactId>aiFundamentals2</artifactId>
+    <artifactId>ClassManager</artifactId>
     <version>0.0.1-SNAPSHOT</version>
     <name>aiFundamentals2</name>
     <description>aiFundamentals2</description>
